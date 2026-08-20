@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Letterhead', 'layout', 'seal']
+
+roboflow:
+  workspace: noorul-hamdha
+  project: prescription-validation-vtlpa
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/noorul-hamdha/prescription-validation-vtlpa/dataset/1
